@@ -17,7 +17,7 @@ Example request body:
 """
 
 from flask import Flask, request, jsonify
-from devsalary.main import load_model, predict_salary
+from main import load_model, predict_salary
 
 app = Flask(__name__)
 
