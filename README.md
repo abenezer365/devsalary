@@ -1,6 +1,6 @@
 # DevSalary
 
-A minimal end to end ML project that predicts a tech worker's expected
+A minimal end-to-end ML project that predicts a tech worker's expected
 salary (USD) from a handful of inputs: experience level, employment
 type, company size, remote ratio, and job title.
 
@@ -106,7 +106,7 @@ Anything not in this list should be sent as `"Other"`.
 
 ## Model
 
-RandomForestRegressor (scikit-learn), one hot encoded categorical
-features. Evaluated with MAE and R². Accuracy is
+RandomForestRegressor (scikit-learn), one-hot encoded categorical
+features. Evaluated with MAE and R². This is an MVP — accuracy is
 limited by the size and noise of the dataset, not tuned for
 production use.
